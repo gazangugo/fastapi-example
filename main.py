@@ -3,7 +3,7 @@ import logging
 import uvicorn
 from fastapi import FastAPI
 
-from src.controllers.products import router as products_router
+from src.controllers.products import router as products_router   # именно такой путь
 
 logger = logging.getLogger(__name__)
 
